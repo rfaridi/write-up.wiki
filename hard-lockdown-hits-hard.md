@@ -1,4 +1,4 @@
-
+## 'Hard' lockdown hits hard the Bangladesh poor
 
 
 The ongoing hard lockdown, which is seen essential to contain both Covid fatalities and infections, has again hit the poor and low-income people hard.
