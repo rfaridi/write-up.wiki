@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[Social protection|Home#social-protection]]
-     * [[Hard lockdown|social-protection#hard-lockdown-observer]]
+ * [[Social protection|social-protection]]
+   * [[Hard lockdown|hard-lockdown-observer]]
 
 
