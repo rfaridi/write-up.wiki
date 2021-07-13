@@ -12,5 +12,5 @@
 
 ### November 
 
-#### [List of BD government stimulus](KPMG-Bangladesh-government-announces)  **(Nov, KPMG)**   
+#### [List of BD government stimulus](KPMG-Bangladesh-government-measures)  **(Nov, KPMG)**   
 
