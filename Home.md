@@ -1,8 +1,6 @@
 Welcome to the write-up wiki!
 
 
-Let me record the articles on social protection 
-
-[Social protection](social-protection)
+This wiki contains news sources for my write-ups 
 
 
