@@ -21,3 +21,7 @@
 
 #### [List of BD government stimulus](KPMG-Bangladesh-government-measures)  **(Nov, KPMG)**   
 
+### May 
+
+#### [Evaluation of BD government stimulus](https://www.lightcastlebd.com/insights/2020/05/the-stimulus-package-can-it-help-our-smes-tackle-the-unprecedented-crisis)  **(May 21, KPMG)**   
+
